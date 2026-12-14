@@ -107,7 +107,7 @@ data.append("message", formData.message);
                   Our Office
                 </h4>
                 <p className="text-gray-600 ml-7 text-sm sm:text-base">
-                  7th floor, Phase 1, HiLITE Business Park, Palazhi, Kozhikode, Kerala 673637
+                  Hustlify Sales School Pvt Ltd, Hilite Business Park, Phase 2, 7th Floor, Calicut, Kerala 673637
                 </p>
               </div>
 
@@ -116,7 +116,7 @@ data.append("message", formData.message);
                   <FaEnvelope className="text-black" />
                   Contact Us
                 </h4>
-                <p className="text-gray-600 ml-7 text-sm sm:text-base">+91 90486 43334</p>
+                <p className="text-gray-600 ml-7 text-sm sm:text-base">+91 96330 64335</p>
                 <p className="text-gray-600 ml-7 text-sm sm:text-base">hustlify.in@gmail.com</p>
               </div>
             </motion.div>
