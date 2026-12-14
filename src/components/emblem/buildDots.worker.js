@@ -4,8 +4,8 @@
 import * as THREE from 'three';
 import { MeshSurfaceSampler } from 'three/examples/jsm/math/MeshSurfaceSampler.js';
 
-const TOTAL = 66000;
-const EDGE_DOTS = 7000;   // silhouette walls: the accent outline that catches the glint
+let TOTAL = 66000;
+let EDGE_DOTS = 7000;   // silhouette walls: the accent outline that catches the glint
 const SCALE = 2.6;        // model units -> world units
 
 function shuffle(a) {
@@ -13,7 +13,10 @@ function shuffle(a) {
   return a;
 }
 
-function build({ positions, index }) {
+function build({ positions, index, total }) {
+  // Phones and low-power devices ask for fewer dots; keep the same body/edge ratio.
+  TOTAL = total || 66000;
+  EDGE_DOTS = Math.round(TOTAL * 7000 / 66000);
   let g = new THREE.BufferGeometry();
   g.setAttribute('position', new THREE.BufferAttribute(positions, 3));
   if (index) g.setIndex(new THREE.BufferAttribute(index, 1));

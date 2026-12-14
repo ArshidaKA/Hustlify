@@ -108,6 +108,11 @@ const Hero = () => {
   useEffect(() => {
     // three.js loads in its own chunk, so the headline paints before the 3D code arrives.
     let dispose = null, cancelled = false;
+    // Start downloading the model now, in parallel with the three.js chunk, instead of after it.
+    if (!document.querySelector('link[href="/models/emblem.glb"]')) {
+      const link = Object.assign(document.createElement("link"), { rel: "preload", as: "fetch", href: "/models/emblem.glb", crossOrigin: "anonymous" });
+      document.head.appendChild(link);
+    }
     import("../../../components/emblem/emblemScene")
       .then(({ mountEmblem }) => {
         if (cancelled) return;
@@ -161,7 +166,7 @@ const Hero = () => {
               <span className="absolute inline-flex h-full w-full rounded-full bg-yellow-300 opacity-60 animate-ping" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-yellow-300" />
             </span>
-            Welcome to Hustlify · Indian Institute of Sales
+            Welcome to Hustlify Sales School Pvt Ltd
           </motion.p>
 
           <motion.h1
