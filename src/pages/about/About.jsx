@@ -45,14 +45,14 @@ function About() {
           "name": "Hustlify Institute",
           "image": "https://www.hustlify.in/images/hustlify-banner.jpg",
           "url": "https://www.hustlify.in",
-          "telephone": "+91-9048643334",
+          "telephone": "+91-9633064335",
           "priceRange": "₹10,000",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "7th Floor, HiLITE Business Park, Palazhi",
+            "streetAddress": "7th Floor, Phase 2, Hilite Business Park",
             "addressLocality": "Calicut",
             "addressRegion": "Kerala",
-            "postalCode": "673014",
+            "postalCode": "673637",
             "addressCountry": "IN"
           },
           "geo": {
