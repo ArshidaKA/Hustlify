@@ -1,5 +1,5 @@
 import React from 'react';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import AboutSection from './Components/AboutHero';
 import MeetOurTeam from './Components/MeetOurTeam';
 import AboutContent from './Components/AboutContent';
@@ -45,14 +45,14 @@ function About() {
           "name": "Hustlify Institute",
           "image": "https://www.hustlify.in/images/hustlify-banner.jpg",
           "url": "https://www.hustlify.in",
-          "telephone": "+91-9048643334",
+          "telephone": "+91-9633064335",
           "priceRange": "₹10,000",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "7th Floor, HiLITE Business Park, Palazhi",
-            "addressLocality": "Calicut",
+            "streetAddress": "Hustlify sales school, Phase 2, 4th Floor, HiLITE Business Park, State Highway 28, Palazhi, Pantheeramkavu",
+            "addressLocality": "Kozhikode",
             "addressRegion": "Kerala",
-            "postalCode": "673014",
+            "postalCode": "673637",
             "addressCountry": "IN"
           },
           "geo": {
